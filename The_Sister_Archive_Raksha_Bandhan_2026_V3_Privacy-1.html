@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Sister Archive — Raksha Bandhan 2026 🎀</title>
+<style>
+:root{--bg:#080611;--card:#151020;--pink:#ff82ca;--purple:#a78bfa;--cream:#fff8ff;--muted:#bdb4ce;--line:#ffffff18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--cream);font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(circle at 15% 0%,#35135d 0,transparent 35%),radial-gradient(circle at 90% 20%,#261447 0,transparent 30%),var(--bg);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.08;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:42px 42px}
+button{font:inherit}.hidden{display:none!important}.screen{min-height:100vh;display:grid;place-items:center;padding:30px 18px}
+.hero{text-align:center;max-width:850px;position:relative;z-index:2}.rakhi{font-size:5rem;animation:float 3s ease-in-out infinite}
+.hero h1{font-size:clamp(2.7rem,9vw,6rem);line-height:.98;margin:18px 0 14px;background:linear-gradient(90deg,#fff,#ff9bd5,#a98aff);-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:1.08rem;line-height:1.7;max-width:650px;margin:0 auto 28px}
+.primary{border:1px solid #ffffff25;border-radius:999px;padding:13px 23px;color:#fff;background:linear-gradient(90deg,#ff79c844,#9d7bff44);cursor:pointer;font-weight:800;box-shadow:0 10px 35px #0005}
+.orb{position:absolute;border-radius:50%;filter:blur(1px);opacity:.45;animation:drift 7s ease-in-out infinite}.orb.one{width:90px;height:90px;background:#ff79c8;left:3%;top:20%}.orb.two{width:70px;height:70px;background:#9d7bff;right:5%;bottom:18%;animation-delay:-2s}
+.star{position:absolute;font-size:1.2rem;animation:twinkle 2.5s infinite ease-in-out}.s1{left:15%;top:10%}.s2{right:15%;top:17%;animation-delay:.8s}.s3{left:10%;bottom:18%;animation-delay:1.4s}.s4{right:10%;bottom:10%;animation-delay:.4s}
+#app{width:min(1050px,92%);margin:auto;padding:55px 0}.top{text-align:center;margin-bottom:28px}.eyebrow{color:var(--pink);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+h2{font-size:clamp(2rem,6vw,3.3rem);margin:7px 0}.sub,.muted{color:var(--muted)}
+.choose{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin:25px auto 40px;max-width:700px}.choice{padding:22px;border:1px solid var(--line);border-radius:25px;background:#ffffff08;color:#fff;cursor:pointer;text-align:center;transition:.2s}.choice:hover{transform:translateY(-4px);background:#ff79c814;border-color:#ff9bd555}
+.tabs{position:sticky;top:12px;z-index:10;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:10px;background:#100b1ddd;backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:22px;margin-bottom:40px}.tab{border:1px solid #ffffff1c;background:#ffffff08;color:#fff;padding:10px 16px;border-radius:999px;cursor:pointer;font-weight:800}.tab.active{background:linear-gradient(90deg,#ff79c855,#9d7bff55);border-color:#ff9bd588}
+.sister{display:none}.sister.active{display:block;animation:rise .65s ease both}.grid{display:grid;grid-template-columns:300px 1fr;gap:20px}
+.card{background:linear-gradient(145deg,#19122bdd,#0f0b19e8);border:1px solid var(--line);border-radius:26px;padding:25px;box-shadow:0 18px 60px #0007}.profile{text-align:center}.avatar{font-size:5rem}.name{font-size:2rem;margin:7px 0}
+.message{font-size:1.04rem;line-height:1.85}.message h3{margin-top:0}.highlight{color:#ff9bd5;font-weight:800}.quote{text-align:center;margin:22px 0;padding:20px;border-radius:20px;background:#ff79c812;border:1px solid #ff79c833;font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:18px}.cards .card h3{margin:8px 0}.icon{font-size:2rem}
+.lock{text-align:center;margin-top:20px;cursor:pointer;background:linear-gradient(145deg,#211535,#120d1d)}.secret{display:none;margin-top:14px;line-height:1.8;text-align:left}.secret.open{display:block;animation:rise .5s ease}
+.letter{margin-top:28px;border-radius:28px;padding:30px;text-align:center;background:radial-gradient(circle at 50% 0%,#ff79c81d,transparent 50%),#120d1d;border:1px solid #ff79c833}.letter p{color:#ddd2e2;line-height:1.8}
+footer{text-align:center;color:var(--muted);padding:55px 10px 20px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(20px,-15px)}}@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+@media(max-width:750px){.grid,.cards,.choose{grid-template-columns:1fr}#app{width:min(94%,650px);padding-top:35px}.tabs{top:7px}}
+
+/* Chapter privacy: JavaScript controls the selected route; hidden means inaccessible
+   through the normal UI after a chapter is chosen. */
+.choice:disabled,.tab:disabled{pointer-events:none}
+</style>
+</head>
+<body>
+<section class="screen" id="intro">
+<div class="orb one"></div><div class="orb two"></div><div class="star s1">✦</div><div class="star s2">✧</div><div class="star s3">⋆</div><div class="star s4">✦</div>
+<div class="hero"><div class="rakhi">🎀✨</div><div class="eyebrow">A little digital gift • 2026</div><h1>The Sister Archive</h1>
+<p>We may have met through screens instead of classrooms, neighborhoods, or family gatherings, but somehow you all became a part of my life anyway.</p>
+<button class="primary" id="enter">Open your gift ✨</button></div>
+</section>
+
+<main id="app" class="hidden">
+<div class="top"><div class="eyebrow">Digital Raksha Bandhan 2026</div><h2>Who are you? 👀</h2><div class="sub">Choose your name — your chapter is yours.</div></div>
+<div class="choose">
+<button class="choice" data-target="seu">🫶<br><b>Seu</b><br><span class="muted">open my chapter</span></button>
+<button class="choice" data-target="evu">😝<br><b>Evu</b><br><span class="muted">open my chapter</span></button>
+<button class="choice" data-target="meu">🤍<br><b>Meu</b><br><span class="muted">open my chapter</span></button>
+<button class="choice" data-target="aneu">😘<br><b>Aneu</b><br><span class="muted">open my chapter</span></button>
+</div>
+
+<nav class="tabs hidden" id="tabs"><span class="tab" style="cursor:default;opacity:.75">🔒 My chapter</span>
+<button class="tab active" data-target="seu">🫶 Seu</button><button class="tab" data-target="evu">😝 Evu</button><button class="tab" data-target="meu">🤍 Meu</button><button class="tab" data-target="aneu">😘 Aneu</button>
+</nav>
+
+<section class="sister" id="seu">
+<div class="grid"><div class="card profile"><div class="avatar">🫶</div><div class="name">Seu 🫶</div><div class="muted">♡ Met January 2026 ♡</div><p class="muted">Bestie • Trio • Bold presence • Big heart</p></div><div class="card message"><h3>💌 A little letter for you</h3><p>Oi Seuu, ik ik, even this is just online bond, but it carries the same importance and emotions for me as in real life, and thnks for beee myy sissss 😘</p><p>We've made so many memories together, from our trio to all the moments you've been there for me. I appreciate your bold personality and your huge presence, but even more than that, I appreciate how much you care and love your people.</p><p><b>Happy Raksha Bandhan, my sissss! 🎀🫶</b></p></div></div>
+<div class="quote">“Online or offline, the bond still matters. 🫶”</div>
+<div class="cards"><div class="card"><div class="icon">👥</div><h3>The Trio</h3><p class="muted">One of the trio members who helped create a ridiculous number of memories.</p></div><div class="card"><div class="icon">💖</div><h3>Big Heart</h3><p class="muted">The little things that make this bond matter.</p></div><div class="card"><div class="icon">😂</div><h3>Memory File</h3><p class="muted">Screenshots, jokes and moments can live here.</p></div></div>
+<div class="card lock" id="seu-lock" data-secret="seu-secret">🔐 Tap to open your secret message<div class="secret" id="seu-secret">This is your private little corner. More personal memories can be added here later. 🫶</div></div>
+</section>
+
+<section class="sister" id="evu">
+<div class="grid"><div class="card profile"><div class="avatar">😝</div><div class="name">Evu 😝</div><div class="muted">♡ January 2026 • Gangster GC ♡</div><p class="muted">Trio member • Teaseful vibes • Angry Bird 🐦</p></div><div class="card message"><h3>💌 A little letter for you</h3><p>Oi Evu, Seerat 😝 ik yr mei vaha pe nhi hu, koi na re, because of it our bond will not change.</p><p>I see our bond genuinely as a true bro and sis bond. Your teasefull vibes 😜 always make me feel more warm inside.</p><p>You advised me in my tough time and gave me some moments of life which made me feel so warm. Those things genuinely mean a lot to me.</p><p>Lovee you, angry bird (suar) 😭🐦</p><p><b>Happy Raksha Bandhan! 🎀🫶</b></p></div></div>
+<div class="cards"><div class="card"><div class="icon">👥</div><h3>The Trio</h3><p class="muted">One of the trio members behind a ridiculous number of memories.</p></div><div class="card"><div class="icon">🫂</div><h3>Tough-Time Support</h3><p class="muted">Your advice and warm little moments mean a lot.</p></div><div class="card"><div class="icon">🐦</div><h3>Angry Bird Mode</h3><p class="muted">An essential part of the Evu experience. 😭</p></div></div>
+<div class="card lock" id="evu-lock" data-secret="evu-secret">🔐 Tap to open your secret message<div class="secret" id="evu-secret">This is your private little corner. More personal memories can be added here later. 😝</div></div>
+</section>
+
+<section class="sister" id="meu">
+<div class="grid"><div class="card profile"><div class="avatar">🤍</div><div class="name">Meu 🤍</div><div class="muted">♡ January 2026 • Gangster GC ♡</div><p class="muted">Sweet soul • Extrovert unlocker • Forever sis</p></div><div class="card message"><h3>💌 A little letter for you</h3><p>My dear Meu (Souparnika 😜), ik my dear siss, it feels bad that you can't tie me rakhi at this Rakshabandhan, but <span class="highlight">we will one day sure</span>.</p><p>Well today I’m sending this e gift, and one day I will give you a real gift. Just think, the one thing common in btw is that <span class="highlight">the love is same for both gifts</span> 😘</p><p>Since we met in the Gangster GC, we never really left each other. The bond just gets stronger and sweeter.</p><p>I appreciate how, being so young, you show so much maturity. I'll always be grateful that you brought out my extrovert version hehe. You consoled me so many times, and that's something I can't really pay back.</p><p><b>Happy Raksha Bandhan, my dear Meu! 🎀🤍</b></p></div></div>
+<div class="quote">“Different gift, same love. One day, the real rakhi too. 🎀🤍”</div>
+<div class="cards"><div class="card"><div class="icon">🎁</div><h3>Digital Today</h3><p class="muted">A small screen-sized gift for a very real bond.</p></div><div class="card"><div class="icon">🌱</div><h3>One Day</h3><p class="muted">The real-world version of this memory is still waiting.</p></div><div class="card"><div class="icon">🤍</div><h3>Same Love</h3><p class="muted">Different gift. Same affection behind it.</p></div></div>
+<div class="card lock" id="meu-lock" data-secret="meu-secret">🔐 Tap to open your secret message<div class="secret" id="meu-secret">This is your private little corner. More personal memories can be added here later. 🤍</div></div>
+</section>
+
+<section class="sister" id="aneu">
+<div class="grid"><div class="card profile"><div class="avatar">😘</div><div class="name">Aneu 😘</div><div class="muted">♡ Crossed paths with the help of Aeu ♡</div><p class="muted">Chaos partner • Tea supplier • Investigation department</p></div><div class="card message"><h3>💌 A little letter for you</h3><p>This is the <span class="highlight">first Raksha Bandhan</span> we gonna celebrate 😝, and yea, aware that it's online celebration.</p><p>But I hope you like my this online e gift. 🎀</p><p>There are neumorous uncountable memories, each day with new tea and idoticness 😝. We can make any random stuff full loaded chaos, and a normal reel sharing day sometimes becomes big investigation cases 😎🔎.</p><p>Little stubborn and chaotic + idotic + sweet potato + smart + caring, all in one = <span class="highlight">Ani Sathi</span>. 😭🍠</p><p><b>Love my dear little Ani Sathi! 😘🎀</b></p></div></div>
+<div class="cards"><div class="card"><div class="icon">☕</div><h3>New Tea Every Day</h3><p class="muted">Every day somehow brings fresh tea and fresh chaos.</p></div><div class="card"><div class="icon">💥</div><h3>Fully Loaded Chaos</h3><p class="muted">Random stuff has absolutely no chance of staying normal.</p></div><div class="card"><div class="icon">🔎</div><h3>Investigation Cases</h3><p class="muted">A normal reel-sharing day can become a detective operation.</p></div></div>
+<div class="quote">“Stubborn + chaotic + idotic + sweet potato + smart + caring = Ani Sathi 😘”</div>
+<div class="card lock" id="aneu-lock" data-secret="aneu-secret">🔐 Tap to open your secret message<div class="secret" id="aneu-secret">This is your private little corner. More personal memories can be added here later. 😎🔎</div></div>
+</section>
+
+<div class="letter"><div class="rakhi">🎀</div><h2>Until the real rakhi someday.</h2><p>I couldn't tie a rakhi through a screen, so I made this little place for the memories instead.</p><p><b>Happy Raksha Bandhan to my online sisters. ❤️</b></p></div>
+<footer>Made with a ridiculous amount of aff<script>
+const intro = document.getElementById('intro');
+const app = document.getElementById('app');
+const tabs = document.querySelectorAll('.tab');
+const choices = document.querySelectorAll('.choice');
+const sections = document.querySelectorAll('.sister');
+const tabbar = document.getElementById('tabs');
+
+const STORAGE_KEY = 'sisterArchiveChosenChapter';
+const VALID_CHAPTERS = new Set(['seu', 'evu', 'meu', 'aneu']);
+
+function lockToChapter(id) {
+  if (!VALID_CHAPTERS.has(id)) return false;
+
+  localStorage.setItem(STORAGE_KEY, id);
+
+  // Remove every route except the selected chapter.
+  choices.forEach(choice => {
+    choice.classList.toggle('hidden', choice.dataset.target !== id);
+    choice.disabled = choice.dataset.target !== id;
+    choice.setAttribute('aria-hidden', choice.dataset.target !== id ? 'true' : 'false');
+  });
+
+  tabs.forEach(tab => {
+    const allowed = tab.dataset.target === id;
+    tab.classList.toggle('hidden', !allowed);
+    tab.disabled = !allowed;
+    tab.setAttribute('aria-hidden', !allowed ? 'true' : 'false');
+  });
+
+  tabbar.classList.remove('hidden');
+  tabbar.querySelectorAll('.tab').forEach(tab => {
+    tab.classList.toggle('active', tab.dataset.target === id);
+  });
+
+  sections.forEach(section => {
+    const allowed = section.id === id;
+    section.classList.toggle('active', allowed);
+    section.classList.toggle('hidden', !allowed);
+    section.setAttribute('aria-hidden', !allowed ? 'true' : 'false');
+  });
+
+  return true;
+}
+
+function openChapter(id, scroll = true) {
+  const chosen = localStorage.getItem(STORAGE_KEY);
+
+  // Once a chapter is chosen, no other chapter can be opened.
+  if (chosen && chosen !== id) return false;
+  if (!VALID_CHAPTERS.has(id)) return false;
+
+  lockToChapter(id);
+
+  if (scroll) {
+    setTimeout(() => {
+      const target = document.getElementById(id);
+      if (target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    }, 30);
+  }
+  return true;
+}
+
+document.getElementById('enter').onclick = () => {
+  intro.classList.add('hidden');
+  app.classList.remove('hidden');
+
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (VALID_CHAPTERS.has(saved)) {
+    // Returning visitor: immediately show only their chapter.
+    openChapter(saved, false);
+    window.scrollTo(0, 0);
+  } else {
+    // First visit: show all four choices.
+    choices.forEach(choice => {
+      choice.classList.remove('hidden');
+      choice.disabled = false;
+      choice.removeAttribute('aria-hidden');
+    });
+    sections.forEach(section => {
+      section.classList.remove('active', 'hidden');
+      section.setAttribute('aria-hidden', 'true');
+    });
+    tabbar.classList.add('hidden');
+    window.scrollTo(0, 0);
+  }
+};
+
+choices.forEach(choice => {
+  choice.addEventListener('click', () => openChapter(choice.dataset.target));
+});
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => openChapter(tab.dataset.target));
+});
+
+// Secret messages are only active inside the selected chapter.
+document.querySelectorAll('.lock').forEach(card => {
+  card.addEventListener('click', () => {
+    const chosen = localStorage.getItem(STORAGE_KEY);
+    const owner = card.id.replace('-lock', '');
+    const secret = card.dataset.secret || '';
+
+    // Verify the secret belongs to the currently selected sister.
+    if (!chosen || !secret.startsWith(chosen + '-')) return;
+
+    const secretEl = document.getElementById(secret);
+    if (secretEl) secretEl.classList.toggle('open');
+  });
+});
+
+// Protect against direct URL/hash navigation such as #evu.
+window.addEventListener('hashchange', () => {
+  const chosen = localStorage.getItem(STORAGE_KEY);
+  if (!chosen) return;
+  if (location.hash && location.hash !== '#' + chosen) {
+    history.replaceState(null, '', '#' + chosen);
+  }
+});
+
+// On load, keep the selected chapter as the only accessible route.
+(() => {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (VALID_CHAPTERS.has(saved)) {
+    intro.classList.remove('hidden');
+    app.classList.add('hidden');
+  }
+})();
+</script>ard.dataset.secret).classList.toggle('open')));
+</script>
+</body>
+</html>
